@@ -1,0 +1,154 @@
+{
+  "project_config": {
+    "title": "ASCII",
+    "regme": "🛠️ Configuration du \"Starter Kit\"",
+    "window_preview": [
+      "╔═════════════════════════════════════════════════════════════════════════════════╗",
+      "║[📗 📕 📒]┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈{[┈┈┈┈codex┈┈┈┈┈]}┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈>║",
+      "╠═════════════════════════════════════════════════════════════════════════════════╣",
+      "║ ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░║",
+      "║ ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░║",
+      "║ ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░║",
+      "║ ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░║",
+      "║ ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░║",
+      "╠═════════════════════════════════════════════════════════════════════════════════╣",
+      "║/💻.📡/<: ██████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 🛰 ║",
+      "╚═════════════════════════════════════════════════════════════════════════════╝"
+    ],
+    "ascii_config": {
+      "tensorBoprders": "╔╗╚╝═║╠╣╦╩╬",
+      "tensorReplie": "├┤┬┴┼╠╣╩",
+      "tensorRendu": "─│·:░▒▓█"
+    }
+  },
+  "security_and_api": {
+    "account_info": {
+      "Account Name": "PHONE, MAIL",
+      "note": "Informations de contact pour le compte client/développeur."
+    },
+    "api_keys": [
+      {
+        "key": "OPENAI_API_KEY",
+        "service": "OpenAI"
+      },
+      {
+        "key": "GEMINI_API_KEY",
+        "service": "Gemini (via @google/genai)"
+      },
+      {
+        "key": "GROQ_API_KEY",
+        "service": "Groq"
+      }
+    ],
+    "project_info": {
+      "Projet": "Nom, Description, Version",
+      "note": "Informations générales du projet (souvent dans package.json)."
+    }
+  },
+  "dependencies": {
+    "local_packages": [
+      "groq-sdk",
+      "@google/genai",
+      "ffmpeg-static / fluent-ffmpeg",
+      "sass",
+      "tone"
+    ],
+    "cdn": [
+      "Bootstrap",
+      "Chart.js",
+      "Three.js",
+      "WebXR (API/Polyfill)"
+    ]
+  },
+  "storage_and_network": {
+    "storage": [
+      {
+        "outil": "GitHub",
+        "usage": "Versionnement du code source et collaboration."
+      },
+      {
+        "outil": "Google Drive / YouTube Data",
+        "usage": "Stockage de fichiers lourds (vidéos, rushs, datasets)."
+      },
+      {
+        "outil": "Wiki (Documentation)",
+        "usage": "Documentation du projet (architecture, API, guide d'installation)."
+      }
+    ],
+    "network": [
+      {
+        "outil": "Google, YouTube, etc.",
+        "usage": "Sources de données ou plateformes de distribution / communication."
+      }
+    ],
+    "team": [
+      {
+        "outil": "user-telegram, user-youtube, etc.",
+        "usage": "Définition des rôles et des canaux de communication de l'équipe."
+      }
+    ]
+  },
+  "architecture": {
+    "note": "Cette structure sépare clairement la logique IA (model/), le Frontend (src/), le Backend (srv/), et les ressources brutes (data/), rendant le projet plus maintenable.",
+    "root_structure": [
+      "build/",
+      "data/",
+      "model/",
+      "public/",
+      "src/",
+      "srv/",
+      "wow/",
+      "node_modules/",
+      ".env",
+      ".gitignore",
+      "Makefile",
+      "build.sh",
+      "package.json"
+    ]
+  },
+  "code_snippets": [
+    {
+      "name": "build.sh",
+      "file_path": "./build.sh",
+      "url_link": "https://github.com/votre_repo/build.sh",
+      "type": "Shell Script",
+      "content": "#!/bin/bash\n\necho \"Démarrage du processus de build...\"\n\n# Créer les répertoires de build s'ils n'existent pas\nmkdir -p build/website\n\n# Copier les fichiers statiques du front-end\ncp -R src/html/* build/website/\ncp -R src/js/* build/website/\ncp -R src/css/* build/website/\ncp -R data/image build/website/\n\necho \"Fichiers copiés dans build/website.\"\n\n# Vous pouvez ajouter ici la minification JS/CSS et d'autres optimisations.\n\necho \"Build terminé.\""
+    },
+    {
+      "name": "aiService.js",
+      "file_path": "./model/aiService.js",
+      "url_link": "https://github.com/votre_repo/model/aiService.js",
+      "type": "JavaScript Module",
+      "content": "import { groqChat } from './groqUtils.js';\nimport { geminiChat } from './geminiUtils.js';\n// import { openAIChat } from './openaiUtils.js'; // si vous l'ajoutez\n\n/**\n * Fonction unifiée pour appeler un modèle de chat IA\n * @param {string} modelName - 'groq', 'gemini', 'openai', etc.\n * @param {string} prompt - Le prompt de l'utilisateur.\n * @returns {Promise<string>} La réponse du modèle.\n */\nexport async function getAiResponse(modelName, prompt) {\n    switch (modelName.toLowerCase()) {\n        case 'groq':\n            return groqChat(prompt);\n        case 'gemini':\n            return geminiChat(prompt);\n        // case 'openai':\n        //     return openAIChat(prompt);\n        default:\n            throw new Error(`Modèle IA non supporté: ${modelName}`);\n    }\n}"
+    },
+    {
+      "name": "groqUtils.js",
+      "file_path": "./model/groqUtils.js",
+      "url_link": "https://github.com/votre_repo/model/groqUtils.js",
+      "type": "JavaScript Utility",
+      "content": "import Groq from 'groq-sdk';\nimport 'dotenv/config'; // Pour charger les variables d'environnement\n\nconst groq = new Groq({ apiKey: process.env.GROQ_API_KEY });\n\nexport async function groqChat(prompt) {\n    try {\n        const response = await groq.chat.completions.create({\n            messages: [{ role: \"user\", content: prompt }],\n            model: \"mixtral-8x7b-32768\" // Exemple de modèle\n        });\n\n        return response.choices[0]?.message?.content || \"Aucune réponse de Groq.\";\n    } catch (error) {\n        console.error(\"Erreur lors de l'appel à l'API Groq:\", error);\n        return \"Erreur technique avec le service Groq.\";\n    }\n}"
+    },
+    {
+      "name": "geminiUtils.js",
+      "file_path": "./model/geminiUtils.js",
+      "url_link": "https://github.com/votre_repo/model/geminiUtils.js",
+      "type": "JavaScript Utility",
+      "content": "// geminiUtils.js\n\n// Pour exécuter ce code, vous devez installer les dépendances suivantes:\n// npm install @google/genai mime\n\nconst {\n  GoogleGenAI,\n} = require('@google/genai');\nconst mime = require('mime');\nconst { writeFile } = require('fs');\n\n/**\n * Enregistre un Buffer dans un fichier sur le système de fichiers.\n * @param {string} fileName Le nom du fichier à enregistrer.\n * @param {Buffer} content Le contenu binaire à écrire.\n */\nfunction saveBinaryFile(fileName, content) {\n  writeFile(fileName, content, (err) => {\n    if (err) {\n      console.error(`Error writing file ${fileName}:`, err);\n      return;\n    }\n    console.log(`File ${fileName} saved to file system.`);\n  });\n}\n\n/**\n * Fonction principale pour interagir avec le modèle Gemini.\n */\nasync function main() {\n  // 1. Initialiser le client GoogleGenAI\n  const ai = new GoogleGenAI({\n    apiKey: process.env.GEMINI_API_KEY,\n  });\n\n  // 2. Configuration pour la réponse (attendre des images et du texte)\n  const config = {\n    responseModalities: [\n        'IMAGE',\n        'TEXT',\n    ],\n  };\n\n  const model = 'gemini-2.5-flash-image';\n  \n  // 3. Définir le contenu de la requête\n  // REMPLACEZ 'INSERT_INPUT_HERE' par votre propre prompt ou contenu d'entrée.\n  const contents = [\n    {\n      role: 'user',\n      parts: [\n        {\n          text: `Test ONE (reponse inline)`,\n        },\n      ],\n    },\n  ];\n\n  // 4. Appeler l'API avec streaming\n  const response = await ai.models.generateContentStream({\n    model,\n    config,\n    contents,\n  });\n\n  let fileIndex = 0;\n\n  // 5. Traiter les chunks de la réponse\n  for await (const chunk of response) {\n    // Vérifications de sécurité et de structure des données\n    if (!chunk.candidates || !chunk.candidates[0].content || !chunk.candidates[0].content.parts) {\n      continue;\n    }\n\n    // Vérifier si le chunk contient des données en ligne (comme une image)\n    if (chunk.candidates?.[0]?.content?.parts?.[0]?.inlineData) {\n      const fileName = `ENTER_FILE_NAME_${fileIndex++}`;\n      const inlineData = chunk.candidates[0].content.parts[0].inlineData;\n\n      // Déduire l'extension de fichier du mimeType\n      const fileExtension = mime.getExtension(inlineData.mimeType || '');\n      \n      // Convertir la chaîne base64 en Buffer binaire\n      const buffer = Buffer.from(inlineData.data || '', 'base64');\n      \n      // Enregistrer l'image\n      saveBinaryFile(`${fileName}.${fileExtension}`, buffer);\n    }\n    // Sinon, afficher le texte du chunk\n    else {\n      console.log(chunk.text);\n    }\n  }\n}\n\nmain();"
+    },
+    {
+      "name": "serveur.js",
+      "file_path": "./srv/serveur.js",
+      "url_link": "https://github.com/votre_repo/srv/serveur.js",
+      "type": "Node.js Server",
+      "content": "import 'dotenv/config'; // Important pour charger les variables d'environnement\nimport express from 'express';\nimport path from 'path';\nimport { fileURLToPath } from 'url';\nimport { getAiResponse } from '../model/aiService.js';\n\nconst __filename = fileURLToPath(import.meta.url);\nconst __dirname = path.dirname(__filename);\nconst app = express();\nconst PORT = process.env.PORT || 3000;\n\n// Middleware pour analyser le corps des requêtes en JSON\napp.use(express.json());\n\n// Servir les fichiers statiques (HTML, CSS, JS du front-end)\n// En dev, on servira directement le dossier src\napp.use(express.static(path.join(__dirname, '../src')));\n\n// --- Route pour l'API IA ---\napp.post('/api/ai-chat', async (req, res) => {\n    const { model, prompt } = req.body;\n\n    if (!model || !prompt) {\n        return res.status(400).json({ error: \"Les champs 'model' et 'prompt' sont requis.\" });\n    }\n\n    try {\n        console.log(`Requête IA reçue pour le modèle ${model}`);\n        const result = await getAiResponse(model, prompt);\n        res.json({ response: result });\n    } catch (error) {\n        console.error(\"Erreur dans la route /api/ai-chat:\", error.message);\n        res.status(500).json({ error: error.message });\n    }\n});\n\n// --- Démarrage du serveur ---\napp.listen(PORT, () => {\n    console.log(`Server démarré sur http://localhost:${PORT}`);\n    console.log(`Mode: ${process.env.NODE_ENV || 'development'}`);\n});"
+    }
+  ],
+  "ia_task": {
+    "prompt_description": "Rédiger la fonction complète `openAIChat` pour le fichier `model/openaiUtils.js`. Cette fonction doit suivre la même structure que `groqChat`, utiliser le package `openai`, et lire la clé `OPENAI_API_KEY` depuis les variables d'environnement.",
+    "ai_response": {
+      "file_path": "./model/openaiUtils.js",
+      "url_link": "https://github.com/votre_repo/model/openaiUtils.js",
+      "content": "```javascript\n// model/openaiUtils.js\nimport OpenAI from 'openai';\nimport 'dotenv/config'; // Pour charger les variables d'environnement\n\nconst openai = new OpenAI({ apiKey: process.env.OPENAI_API_KEY });\n\n/**\n * Envoie un prompt à l'API OpenAI Chat Completions.\n * @param {string} prompt - Le prompt de l'utilisateur.\n * @returns {Promise<string>} La réponse du modèle.\n */\nexport async function openAIChat(prompt) {\n    try {\n        const response = await openai.chat.completions.create({\n            messages: [\n                { role: \"system\", content: \"You are a helpful assistant.\" }, // Ajout du rôle système pour un meilleur contrôle\n                { role: \"user\", content: prompt }\n            ],\n            model: \"gpt-4o\" // Modèle actuel recommandé\n        });\n\n        return response.choices[0]?.message?.content || \"Aucune réponse d'OpenAI.\";\n    } catch (error) {\n        console.error(\"Erreur lors de l'appel à l'API OpenAI:\", error);\n        return \"Erreur technique avec le service OpenAI.\";\n    }\n}\n```"
+    }
+  }
+}

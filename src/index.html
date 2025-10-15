@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Codex STARTER KIT - Documentation Dynamique</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .ascii-header { font-family: monospace; white-space: pre; font-size: 0.7rem; color: #0d6efd; background-color: #f8f9fa; padding: 15px; border-radius: 8px; overflow-x: auto; }
+        .nav-link.active { font-weight: bold; border-left: 3px solid #0d6efd; background-color: #f0f8ff; }
+        .code-snippet-pre { background-color: #212529; color: #fff; padding: 15px; border-radius: 6px; overflow-x: auto; }
+        .modal-body-code { font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+    <div class="container-fluid">
+        <header class="bg-dark text-white p-4 mb-4">
+            <div class="container">
+                <h1 class="display-4">Codex AI Starter Kit 🚀</h1>
+                <p class="lead">Guide dynamique pour les développeurs (Débutant à Expert)</p>
+            </div>
+        </header>
+
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="list-group sticky-top" id="main-nav-menu" style="top: 20px;">
+                        <a href="#" class="list-group-item list-group-item-action disabled">Chargement du Menu...</a>
+                    </div>
+                </div>
+
+                <div class="col-md-9">
+                    <div id="content-container">
+                        <div class="alert alert-info">Veuillez sélectionner une section dans le menu de gauche.</div>
+                    </div>
+
+                    <nav class="mt-4">
+                        <ul class="pagination justify-content-center" id="pagination-controls">
+                            </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="modal fade" id="codeModal" tabindex="-1" aria-labelledby="codeModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="codeModalLabel">Snippet de Code</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p><strong>Fichier:</strong> <span id="modal-file-path"></span></p>
+                    <pre class="code-snippet-pre"><code id="modal-code-content" class="modal-body-code">Chargement...</code></pre>
+                </div>
+                <div class="modal-footer">
+                    <a id="modal-link-btn" href="#" target="_blank" class="btn btn-sm btn-outline-primary">Voir sur GitHub</a>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script type="module">
+        import webmidi from 'https://cdn.jsdelivr.net/npm/webmidi@3.1.14/+esm';
+    
+        // Exemple simple d'utilisation de WebMidi
+        webmidi.enable((err) => {
+            if (err) {
+                console.error("WebMidi n'a pas pu être activé.", err);
+            } else {
+                console.log("WebMidi est prêt !");
+                // Logique MIDI ici, par exemple l'affichage des entrées/sorties
+            }
+        });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="js/howto.js"></script> 
+</body>
+</html>
