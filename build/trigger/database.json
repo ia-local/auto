@@ -1,0 +1,16 @@
+{
+"last_trigger_id": 42,
+"config": {
+"groq_model": "llama3-8b-8192",
+"port": 3000,
+"api_key_placeholder": "YOUR_GROQ_API_KEY"
+},
+"automation_log": [
+{
+"id": 1,
+"name": "Initialisation du Serveur",
+"timestamp": "2025-10-17T10:00:00Z",
+"status": "Success"
+}
+]
+}

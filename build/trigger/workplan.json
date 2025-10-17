@@ -1,0 +1,155 @@
+{
+"project_name": "Trigger Automation - Développement Agile",
+"version": "1.0.0",
+"status": "En cours",
+"workplan": [
+{
+"phase_id": "P1",
+"name": "Infrastructure & Backend Minimal",
+"duration": "3 Jours",
+"sprints": [
+{
+"task_id": "1.1",
+"name": "Validation du Build et Dépendances",
+"files": ["package.json", "build.sh", "Makefile"],
+"objective": "Valider le script de construction et l'installation des dépendances.",
+"status": "À faire",
+"keywords": ["BUILD", "INIT", "DEPENDANCES", "CRUD:R"]
+},
+{
+"task_id": "1.2",
+"name": "Serveur Express Minimal",
+"files": ["serveur.js", "trigger.js"],
+"objective": "Mettre en place Express, routes '/' et '/api/status'.",
+"status": "À faire",
+"keywords": ["EXPRESS", "ROUTING", "API", "VIM:GO"]
+},
+{
+"task_id": "1.3",
+"name": "Service de Données CRUD",
+"files": ["serveur.js", "database.json"],
+"objective": "Implémenter la lecture et l'écriture asynchrone (CRUD:R/U) de database.json. Créer la route /api/config.",
+"status": "À faire",
+"keywords": ["CRUD:R", "CRUD:U", "FS", "DATA", "VIM:EDIT"]
+},
+{
+"task_id": "1.4",
+"name": "Frontend Statique de Base",
+"files": ["public/index.html"],
+"objective": "S'assurer que le serveur sert correctement les fichiers statiques.",
+"status": "À faire",
+"keywords": ["STATIC", "HTML", "FRONTEND"]
+}
+]
+},
+{
+"phase_id": "P2",
+"name": "Intégration IA & Logique de Trigger",
+"duration": "4 Jours",
+"sprints": [
+{
+"task_id": "2.1",
+"name": "Intégration Groq SDK",
+"files": ["serveur.js", "aiService.js"],
+"objective": "Configurer et tester le groq-sdk. Créer la fonction generateGroqContent().",
+"status": "À faire",
+"keywords": ["AI", "GROQ", "SDK", "API_KEY"]
+},
+{
+"task_id": "2.2",
+"name": "Route POST /api/trigger",
+"files": ["serveur.js", "aiService.js"],
+"objective": "Créer la route principale pour la réception des actions (basée sur 'automation_models').",
+"status": "À faire",
+"keywords": ["POST", "TRIGGER", "MODEL", "CRUD:C"]
+},
+{
+"task_id": "2.3",
+"name": "Logique d'Itération et de Journalisation (CRUD:C)",
+"files": ["serveur.js", "database.json"],
+"objective": "Implémenter la simulation des étapes (iterations) et l'enregistrement dans automation_log (CRUD:C).",
+"status": "À faire",
+"keywords": ["ITERATION", "LOG", "CRUD:C", "SIMULATION"]
+},
+{
+"task_id": "2.4",
+"name": "Affichage des Logs Côté Client",
+"files": ["serveur.js", "public/script.js"],
+"objective": "Créer la route /api/log et mettre à jour le script client pour afficher les logs.",
+"status": "À faire",
+"keywords": ["FRONTEND", "AJAX", "LOG", "CRUD:R"]
+}
+]
+},
+{
+"phase_id": "P3",
+"name": "Frontend Riche & Visualisation",
+"duration": "5 Jours",
+"sprints": [
+{
+"task_id": "3.1",
+"name": "Styling SASS & Réactivité",
+"files": ["src/css", "public/style.css", "public/index.html"],
+"objective": "Finaliser le processus de compilation SASS et assurer un design responsive.",
+"status": "À faire",
+"keywords": ["SASS", "CSS", "DESIGN", "RESPONSIVE"]
+},
+{
+"task_id": "3.2",
+"name": "Formulaire Dynamique des Modèles",
+"files": ["public/script.js", "public/index.html"],
+"objective": "Créer un sélecteur de modèle qui met à jour les champs de paramètres du formulaire.",
+"status": "À faire",
+"keywords": ["FORM", "DYNAMIC", "AJAX", "UX"]
+},
+{
+"task_id": "3.3",
+"name": "Intégration Chart.js",
+"files": ["public/script.js", "public/index.html"],
+"objective": "Intégrer Chart.js pour visualiser les métriques de performance.",
+"status": "À faire",
+"keywords": ["CHARTJS", "VISUALISATION", "DATA"]
+},
+{
+"task_id": "3.4",
+"name": "Intégration Three.js & Feedback Audio (MIDI)",
+"files": ["public/script.js", "public/index.html"],
+"objective": "Configurer la simulation 3D et le feedback sonore (Tone.js/MIDI).",
+"status": "À faire",
+"keywords": ["THREEJS", "MIDI", "TONEJS", "3D"]
+}
+]
+},
+{
+"phase_id": "P4",
+"name": "Améliorations & Documentation",
+"duration": "3 Jours",
+"sprints": [
+{
+"task_id": "4.1",
+"name": "Documentation Finale",
+"files": ["readme.md"],
+"objective": "Rédiger une documentation complète (installation, commandes, API).",
+"status": "À faire",
+"keywords": ["DOC", "README", "MANUAL"]
+},
+{
+"task_id": "4.2",
+"name": "Gestion Avancée des Erreurs",
+"files": ["serveur.js", "public/script.js"],
+"objective": "Améliorer la gestion des erreurs (4xx, 5xx) et les messages d'erreur du frontend.",
+"status": "À faire",
+"keywords": ["ERROR", "EXCEPTION", "DEBUG"]
+},
+{
+"task_id": "4.3",
+"name": "Nettoyage du Code et Commentaires",
+"files": ["*"],
+"objective": "Réviser le code pour la lisibilité et assurer des commentaires clairs (style VIM-like pour l'édition rapide).",
+"status": "À faire",
+"keywords": ["CLEANUP", "REFACTOR", "COMMENTS", "VIM:CMD"]
+}
+]
+}
+]
+}
